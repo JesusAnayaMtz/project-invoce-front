@@ -175,7 +175,9 @@ export function InvoicesListPage() {
                 <TableCell className="font-medium font-mono">#{inv.number}</TableCell>
                 <TableCell>{inv.client.name}</TableCell>
                 <TableCell className="text-muted-foreground">
-                  {new Date(inv.issueDate).toLocaleDateString()}
+                  {new Date(inv.issueDate).toLocaleDateString(undefined, {
+                    timeZone: 'UTC',
+                  })}
                 </TableCell>
                 <TableCell>
                   <Badge variant={statusVariant[inv.status]}>

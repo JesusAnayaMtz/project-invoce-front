@@ -24,6 +24,7 @@ export function fmtDate(iso: string | null | undefined) {
       year: 'numeric',
       month: 'long',
       day: 'numeric',
+      timeZone: 'UTC',
     });
   } catch {
     return iso;

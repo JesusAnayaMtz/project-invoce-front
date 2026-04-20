@@ -141,7 +141,9 @@ export function DashboardPage() {
                         </span>
                       </div>
                       <div className="text-xs text-muted-foreground">
-                        {new Date(inv.issueDate).toLocaleDateString()}
+                        {new Date(inv.issueDate).toLocaleDateString(undefined, {
+                          timeZone: 'UTC',
+                        })}
                       </div>
                     </div>
                     <Badge variant={statusBadge[inv.status].variant}>

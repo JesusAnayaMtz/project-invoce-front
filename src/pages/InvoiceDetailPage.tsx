@@ -34,6 +34,7 @@ const fmtDate = (iso: string | null | undefined) =>
     year: 'numeric',
     month: 'long',
     day: 'numeric',
+    timeZone: 'UTC',
   }) : '—';
 
 const statusLabel: Record<Invoice['status'], string> = {
